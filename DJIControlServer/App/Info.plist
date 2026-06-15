@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>DJI Control Server</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>$(PRODUCT_NAME)</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+
+    <!-- DJI Mobile SDK app key. Generate one on the DJI developer portal,
+         registered against this app's bundle identifier, and paste it here. -->
+    <key>DJISDKAppKey</key>
+    <string>YOUR-DJI-APP-KEY-HERE</string>
+
+    <!-- DJI products connect over the MFi External Accessory framework. -->
+    <key>UISupportedExternalAccessoryProtocols</key>
+    <array>
+        <string>com.dji.video</string>
+        <string>com.dji.protocol</string>
+        <string>com.dji.common</string>
+    </array>
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>external-accessory</string>
+    </array>
+
+    <!-- Permission usage descriptions required by the SDK and the local server. -->
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>Used to connect to and control the DJI aircraft.</string>
+    <key>NSBluetoothPeripheralUsageDescription</key>
+    <string>Used to connect to and control the DJI aircraft.</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Used by the DJI SDK to report aircraft location and heading.</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Used by the DJI SDK to report aircraft location and heading.</string>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>Hosts the drone control REST API for other devices on your local network.</string>
+
+    <!-- The DJI SDK communicates with backend services over HTTP. -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+    </dict>
+
+    <key>UILaunchScreen</key>
+    <dict/>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+</dict>
+</plist>
